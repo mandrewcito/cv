@@ -149,11 +149,19 @@
                 "type": "technology"
               },
               {
+                "name": "Docker",
+                "type": "technology"
+              },
+              {
                 "name": "Git",
                 "type": "technology"
               },
               {
                 "name": "JavaScript",
+                "type": "technology"
+              },
+              {
+                "name": "OpenCV",
                 "type": "technology"
               },
               {
@@ -188,7 +196,7 @@
                 "type": "technology"
               },
               {
-                "name": "JAVA",
+                "name": "Java",
                 "type": "technology"
               },
               {
@@ -219,7 +227,7 @@
                 "type": "technology"
               },
               {
-                "name": "JAVA",
+                "name": "Java",
                 "type": "technology"
               },
               {
@@ -476,9 +484,6 @@
           "URL": "https://twitter.com/mandrewcito",
           "type": "twitter"
         }
-      ],
-      "contactMails": [
-        "anbaalo@gmail.com"
       ]
     },
     "preferences": {
