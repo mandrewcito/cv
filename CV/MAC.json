@@ -417,6 +417,18 @@
         "finishDate": "2011-06-01"
       },
       {
+        "studyType": "officialDegree",
+        "degreeAchieved": true,
+        "name": "Master en Complex problem solving",
+        "startDate": "2025-03-01",
+        "institution": {
+          "name": "UNIR",
+          "description": "Formación especializada en análisis y resolución de problemas complejos, con enfoque práctico y multidisciplinar. Aplicación de metodologías estructuradas para identificar causas raíz, evaluar escenarios, diseñar soluciones y optimizar la toma de decisiones.\n\nConocimiento y aplicación de metodologías como CATWOE, Kepner-Tregoe, Design Thinking, 8D, Ishikawa, Diagrama de Pareto, 5 Porqués y FMEA, así como técnicas de resolución colaborativa de problemas (Crowd CPS).",
+          "URL": "https://www.unir.net/ciencias-sociales/master-problem-solving/"
+        },
+        "finishDate": "2026-01-01"
+      },
+      {
         "studyType": "certification",
         "degreeAchieved": true,
         "name": "PHP Zend 5.3",
